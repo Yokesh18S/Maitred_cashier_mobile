@@ -2,14 +2,7 @@
 
 Multi-tenant Hotel / Restaurant Waiter & Cashier Mobile POS built with React Native (Expo + TypeScript) and a decoupled backend adapter layer (`src/services/api/`).
 
-## Configuration
 
-Set the default backend endpoint in `.env`:
-
-```env
-EXPO_PUBLIC_API_URL=https://dev-api.maitrepos.com
-EXPO_PUBLIC_BACKEND_ADAPTER=maitred
-```
 
 Staff can also switch backend URLs or toggle between the **MaitreD FastAPI** adapter and the **Generic 13-Endpoint REST** adapter at runtime from the **Server Configuration** modal.
 
